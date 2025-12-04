@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem
+            id="school_base_menu"
+            name="آموزش"
+            sequence="10"
+            web_icon="school_b,static/description/icon.png">
+
+        <menuitem id="student_base_menu" name="دانشجویان" sequence="2">
+
+            <menuitem
+                    id="student_base_list_menu"
+                    name="لیست دانشجویان"
+                    action="action_school_base_student"
+                    sequence="1"
+            />
+
+        </menuitem>
+
+
+    </menuitem>
+
+</odoo>
