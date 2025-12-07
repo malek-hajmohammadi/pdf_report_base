@@ -22,6 +22,9 @@ Long description of module's purpose
     'data': [
         'security/ir.model.access.csv',
         'views/student_views.xml',
+        'views/course_views.xml',
+        'views/semester_views.xml',
+        'views/teacher_views.xml',
         'views/school_menus.xml'
 
     ],

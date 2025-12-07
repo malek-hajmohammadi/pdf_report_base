@@ -1,14 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
 <!-- List View -->
         <record id="view_school_course_tree" model="ir.ui.view">
-            <field name="name">school.course.tree</field>
+            <field name="name">school.course.list</field>
             <field name="model">school.course</field>
             <field name="arch" type="xml">
-                <tree>
+                <list>
                     <field name="name"/>
-                    <field name="code"/>
-                    <field name="credit"/>
-                    <field name="teacher_id"/>
-                </tree>
+                    <field name="course_code"/>
+                    <field name="unit_count"/>
+<!--                    <field name="teacher_id"/>-->
+                </list>
             </field>
         </record>
 
@@ -21,23 +23,29 @@
                     <sheet>
                         <group>
                             <field name="name"/>
-                            <field name="code"/>
-                            <field name="credit"/>
-                            <field name="teacher_id"/>
+                    <field name="course_code"/>
+                    <field name="unit_count"/>
+<!--                    <field name="teacher_id"/>-->
                         </group>
 
-                        <notebook>
-                            <page string="Students">
-                                <field name="student_ids">
-                                    <tree>
-                                        <field name="name"/>
-                                        <field name="student_code"/>
-                                        <field name="email"/>
-                                    </tree>
-                                </field>
-                            </page>
-                        </notebook>
+<!--                        <notebook>-->
+<!--                            <page string="Students">-->
+<!--                                <field name="student_ids">-->
+<!--                                    <tree>-->
+<!--                                        <field name="name"/>-->
+<!--                                        <field name="student_code"/>-->
+<!--                                        <field name="email"/>-->
+<!--                                    </tree>-->
+<!--                                </field>-->
+<!--                            </page>-->
+<!--                        </notebook>-->
                     </sheet>
                 </form>
             </field>
         </record>
+    <record id="action_school_base_course" model="ir.actions.act_window">
+        <field name="name">Courses</field>
+        <field name="res_model">school.course</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

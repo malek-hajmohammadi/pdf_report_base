@@ -1,52 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_school_teacher_list" model="ir.ui.view">
+        <field name="name">school.teacher.list</field>
+        <field name="model">school.teacher</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="email"/>
+                <field name="mobile"/>
+            </list>
+        </field>
+    </record>
 
-        <record id="action_school_teacher" model="ir.actions.act_window">
-            <field name="name">Teachers</field>
-            <field name="res_model">school.teacher</field>
-            <field name="view_mode">tree,form</field>
-        </record>
+    <record id="view_school_teacher_form" model="ir.ui.view">
+        <field name="name">school.teacher.form</field>
+        <field name="model">school.teacher</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="email"/>
+                        <field name="mobile"/>
+                    </group>
 
-        <menuitem id="menu_school_teacher"
-                  name="Teachers"
-                  parent="school_menu_root"
-                  action="action_school_teacher"
-                  sequence="2"/>
+<!--                    <notebook>-->
+<!--                        <page string="Courses">-->
+<!--                            <field name="course_ids">-->
+<!--                                <tree>-->
+<!--                                    <field name="name"/>-->
+<!--                                    <field name="code"/>-->
+<!--                                </tree>-->
+<!--                            </field>-->
+<!--                        </page>-->
+<!--                    </notebook>-->
 
-        <record id="view_school_teacher_tree" model="ir.ui.view">
-            <field name="name">school.teacher.tree</field>
-            <field name="model">school.teacher</field>
-            <field name="arch" type="xml">
-                <tree>
-                    <field name="name"/>
-                    <field name="email"/>
-                    <field name="phone"/>
-                </tree>
-            </field>
-        </record>
-
-        <record id="view_school_teacher_form" model="ir.ui.view">
-            <field name="name">school.teacher.form</field>
-            <field name="model">school.teacher</field>
-            <field name="arch" type="xml">
-                <form>
-                    <sheet>
-                        <group>
-                            <field name="name"/>
-                            <field name="email"/>
-                            <field name="phone"/>
-                        </group>
-
-                        <notebook>
-                            <page string="Courses">
-                                <field name="course_ids">
-                                    <tree>
-                                        <field name="name"/>
-                                        <field name="code"/>
-                                    </tree>
-                                </field>
-                            </page>
-                        </notebook>
-
-                    </sheet>
-                </form>
-            </field>
-        </record>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_school_base_teacher" model="ir.actions.act_window">
+        <field name="name">Teachers</field>
+        <field name="res_model">school.teacher</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

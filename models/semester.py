@@ -7,9 +7,9 @@ class Semester(models.Model):
     name = fields.Char(string="Semester Name", required=True)
     year = fields.Integer(string="Year")
     term = fields.Selection([
-        ('spring', "Spring"),
-        ('summer', "Summer"),
-        ('fall', "Fall"),
-    ], string="Term")
+        ('first', "اول"),
+        ('second', "دوم"),
+        ('summer', "تابستان"),
+    ], string="first")
 
-    class_ids = fields.One2many('school.class', 'semester_id', string="Classes")
+    # class_ids = fields.One2many('school.class', 'semester_id', string="Classes")

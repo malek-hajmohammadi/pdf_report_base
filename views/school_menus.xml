@@ -16,6 +16,36 @@
             />
 
         </menuitem>
+        <menuitem id="course_base_menu" name="دروس" sequence="3">
+
+            <menuitem
+                    id="course_base_list_menu"
+                    name="لیست دروس"
+                    action="action_school_base_course"
+                    sequence="2"
+            />
+
+        </menuitem>
+        <menuitem id="semester_base_menu" name="ترم" sequence="3">
+
+            <menuitem
+                    id="semester_base_list_menu"
+                    name="لیست ترم ها"
+                    action="action_school_base_semester"
+                    sequence="3"
+            />
+
+        </menuitem>
+        <menuitem id="teacher_base_menu" name="استاد" sequence="5">
+
+            <menuitem
+                    id="teacher_base_list_menu"
+                    name="لیست اساتید"
+                    action="action_school_base_teacher"
+                    sequence="4"
+            />
+
+        </menuitem>
 
 
     </menuitem>
