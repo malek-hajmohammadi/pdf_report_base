@@ -25,8 +25,10 @@ Long description of module's purpose
         'views/course_views.xml',
         'views/semester_views.xml',
         'views/teacher_views.xml',
+        'views/department_views.xml',
+        'views/classt_views.xml',
+        'views/enrollment_views.xml',
         'views/school_menus.xml'
-
     ],
     "application": True,
 

@@ -7,8 +7,8 @@ class Classt(models.Model):
     course_id = fields.Many2one('school.course', string="Course", required=True)
     semester_id = fields.Many2one('school.semester', string="Semester", required=True)
 
-    class_code = fields.Char(string="Class Code")
-    capacity = fields.Integer(string="Capacity")
-    schedule = fields.Char(string="Schedule")
+    class_code = fields.Char(string="کد کلاس")
+    capacity = fields.Integer(string="ظرفیت")
+    schedule = fields.Char(string="برنامه")
 
     enrollment_ids = fields.One2many('school.enrollment', 'class_id', string="Enrollments")

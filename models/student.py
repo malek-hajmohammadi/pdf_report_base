@@ -12,6 +12,6 @@ class Student(models.Model):
     email = fields.Char(string="Email")
 
     entry_year = fields.Integer(string="سال ورود")
-    # department_id = fields.Many2one('school.department', string="Department")
+    department_id = fields.Many2one('school.department', string="Department")
     #
-    # enrollment_ids = fields.One2many('school.enrollment', 'student_id', string="Enrollments")
+    enrollment_ids = fields.One2many('school.enrollment', 'student_id', string="Enrollments")
