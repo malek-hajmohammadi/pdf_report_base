@@ -4,7 +4,7 @@
             id="school_base_menu"
             name="آموزش"
             sequence="10"
-            web_icon="school_b,static/description/icon.png">
+            web_icon="pdf_report_base,static/description/icon.png">
 
         <menuitem id="student_base_menu" name="دانشجویان" sequence="2">
 
