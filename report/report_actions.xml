@@ -1,0 +1,11 @@
+<odoo>
+<record id="student_action_report" model="ir.actions.report">
+        <field name="name">چاپ اطلاعات دانشجو</field>
+        <field name="model">school.student</field>
+        <field name="binding_model_id" ref="model_school_student"/>
+        <field name="report_type">qweb-pdf</field>
+        <field name="binding_type">report</field>
+        <field name="report_name">school_b.report_student_info</field>
+        <field name="report_file">school_b.report_student_info</field>
+    </record>
+</odoo>

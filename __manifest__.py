@@ -28,7 +28,9 @@ Long description of module's purpose
         'views/department_views.xml',
         'views/classt_views.xml',
         'views/enrollment_views.xml',
-        'views/school_menus.xml'
+        'views/school_menus.xml',
+        'report/student_info_template.xml',
+        'report/report_actions.xml'
     ],
     "application": True,
 
