@@ -8,7 +8,4 @@ class Course(models.Model):
     course_code = fields.Char(string="کد درس", required=True)
     unit_count = fields.Integer(string="واحد", required=True)
 
-    teacher_id = fields.Many2one('school.teacher', string="Teacher")
-    department_id = fields.Many2one('school.department', string="Department")
-    #
-    class_ids = fields.One2many('school.classt', 'course_id', string="Classes")
+    student_id = fields.Many2one('school.student',string='دانشجو')

@@ -26,56 +26,56 @@
             />
 
         </menuitem>
-        <menuitem id="semester_base_menu" name="ترم" sequence="3">
+<!--        <menuitem id="semester_base_menu" name="ترم" sequence="3">-->
 
-            <menuitem
-                    id="semester_base_list_menu"
-                    name="لیست ترم ها"
-                    action="action_school_base_semester"
-                    sequence="3"
-            />
+<!--            <menuitem-->
+<!--                    id="semester_base_list_menu"-->
+<!--                    name="لیست ترم ها"-->
+<!--                    action="action_school_base_semester"-->
+<!--                    sequence="3"-->
+<!--            />-->
 
-        </menuitem>
-        <menuitem id="teacher_base_menu" name="استاد" sequence="5">
+<!--        </menuitem>-->
+<!--        <menuitem id="teacher_base_menu" name="استاد" sequence="5">-->
 
-            <menuitem
-                    id="teacher_base_list_menu"
-                    name="لیست اساتید"
-                    action="action_school_base_teacher"
-                    sequence="4"
-            />
+<!--            <menuitem-->
+<!--                    id="teacher_base_list_menu"-->
+<!--                    name="لیست اساتید"-->
+<!--                    action="action_school_base_teacher"-->
+<!--                    sequence="4"-->
+<!--            />-->
 
-        </menuitem>
-        <menuitem id="department_base_menu" name="دپارتمان" sequence="6">
+<!--        </menuitem>-->
+<!--        <menuitem id="department_base_menu" name="دپارتمان" sequence="6">-->
 
-            <menuitem
-                    id="department_base_list_menu"
-                    name="دپارتمان ها"
-                    action="action_school_base_department"
-                    sequence="5"
-            />
+<!--            <menuitem-->
+<!--                    id="department_base_list_menu"-->
+<!--                    name="دپارتمان ها"-->
+<!--                    action="action_school_base_department"-->
+<!--                    sequence="5"-->
+<!--            />-->
 
-        </menuitem>
-        <menuitem id="class_base_menu" name="کلاس" sequence="7">
+<!--        </menuitem>-->
+<!--        <menuitem id="class_base_menu" name="کلاس" sequence="7">-->
 
-            <menuitem
-                    id="class_base_list_menu"
-                    name="کلاس ها"
-                    action="action_school_base_class"
-                    sequence="6"
-            />
+<!--            <menuitem-->
+<!--                    id="class_base_list_menu"-->
+<!--                    name="کلاس ها"-->
+<!--                    action="action_school_base_class"-->
+<!--                    sequence="6"-->
+<!--            />-->
 
-        </menuitem>
-        <menuitem id="enrollment_base_menu" name="نمرات" sequence="7">
+<!--        </menuitem>-->
+<!--        <menuitem id="enrollment_base_menu" name="نمرات" sequence="7">-->
 
-            <menuitem
-                    id="enrollment_base_list_menu"
-                    name="نمرات"
-                    action="action_school_base_enrollment"
-                    sequence="6"
-            />
+<!--            <menuitem-->
+<!--                    id="enrollment_base_list_menu"-->
+<!--                    name="نمرات"-->
+<!--                    action="action_school_base_enrollment"-->
+<!--                    sequence="6"-->
+<!--            />-->
 
-        </menuitem>
+<!--        </menuitem>-->
 
 
     </menuitem>

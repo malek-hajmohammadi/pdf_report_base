@@ -6,5 +6,5 @@ class Department(models.Model):
 
     name = fields.Char(string="دپارتمان", required=True)
 
-    student_ids = fields.One2many('school.student', 'department_id', string="Students")
-    course_ids = fields.One2many('school.course', 'department_id', string="Courses")
+    # student_ids = fields.One2many('school.student', 'department_id', string="Students")
+    # course_ids = fields.One2many('school.course', 'department_id', string="Courses")

@@ -13,6 +13,20 @@
                         <field name="last_name"/>
                         <field name="student_number"/>
                     </group>
+                    <notebook>
+                        <page string="دروس انتخابی" name="taken_course">
+                            <group>
+                                <group>
+                                    <field name="course_ids"/>
+                                </group>
+                                <group>
+
+                                </group>
+                            </group>
+
+
+                        </page>
+                    </notebook>
 
 
                 </sheet>
@@ -28,9 +42,9 @@
                 <field name="first_name"/>
                 <field name="last_name"/>
                 <field name="student_number"/>
-
             </list>
         </field>
+
     </record>
 
 

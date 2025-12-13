@@ -8,4 +8,4 @@ class Teacher(models.Model):
     email = fields.Char(string="ایمیل")
     mobile = fields.Char(string="موبایل")
 
-    course_ids = fields.One2many('school.course', 'teacher_id', string="Courses")
+    # course_ids = fields.One2many('school.course', 'teacher_id', string="Courses")

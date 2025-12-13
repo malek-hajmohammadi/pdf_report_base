@@ -12,4 +12,4 @@ class Semester(models.Model):
         ('summer', "تابستان"),
     ], string="first")
 
-    class_ids = fields.One2many('school.classt', 'semester_id', string="Classes")
+    # class_ids = fields.One2many('school.classt', 'semester_id', string="Classes")

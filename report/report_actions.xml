@@ -27,7 +27,16 @@
         <field name="paperformat_id" ref="paperformat_without_margin"/>
     </record>
 
-
+    <record id="student_with_courses_action_report" model="ir.actions.report">
+        <field name="name"> چاپ اطلاعات دانشجو با دروس</field>
+        <field name="model">school.student</field>
+        <field name="binding_model_id" ref="model_school_student"/>
+        <field name="report_type">qweb-pdf</field>
+        <field name="binding_type">report</field>
+        <field name="report_name">school_b.report_student_with_courses</field>
+        <field name="report_file">school_b.report_student_with_courses</field>
+        <field name="paperformat_id" ref="paperformat_without_margin"/>
+    </record>
 </odoo>
 
 
