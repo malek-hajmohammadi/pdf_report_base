@@ -1,0 +1,8 @@
+table.tstudent td{
+    padding-left: 12px !important;
+}
+table.tstudent th{
+    padding-left: 12px !important;
+    background-color: #0a84ff !important;
+    color: white !important;
+}

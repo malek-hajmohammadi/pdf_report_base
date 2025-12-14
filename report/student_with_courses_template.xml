@@ -5,18 +5,74 @@
             <t t-call="web.html_container">
                 <t t-foreach="docs" t-as="o">
                     <t t-call="web.external_layout">
+                        <div class="page">
+                            <div class="row">
+                                <div class="col-12">
+                                    <table class="table tstudent">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    نام دانشجو:
+                                                </td>
+                                                <td>
+                                                   <t t-esc="o.first_name"/>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    نام خانوادگی:
+                                                </td>
+                                                <td>
+                                                    <t t-esc="o.last_name"/>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    شماره دانشجویی:
+                                                </td>
+                                                <td>
+                                                   <t t-esc="o.student_number"/>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
 
-
-                        <t t-esc="o.first_name"/>
-                        <t t-esc="o.last_name"/>
-
-                        <t t-foreach="o.course_ids" t-as="course">
-                            <div>
-                                <t t-esc="course.name"/>
                             </div>
+                            <div class="row mt-4">
+                                <div class="col-12">
+                                    <table class="table tstudent">
+                                        <tbody>
+                                            <tr>
+                                                <th>
+                                                  نام درس
+                                                </th>
+                                                <th>
+                                                    کد درس
+                                                </th>
+                                                <th>
+                                                    واحد
+                                                </th>
+                                            </tr>
+                                            <t t-foreach="o.course_ids" t-as="course">
+                                                <tr>
+                                                    <td>
+                                                         <t t-esc="course.name"/>
+                                                    </td>
+                                                    <td>
+                                                        <t t-esc="course.course_code"/>
+                                                    </td>
+                                                    <td>
+                                                        <t t-esc="course.unit_count"/>
+                                                    </td>
+                                                </tr>
+                                            </t>
+                                        </tbody>
+                                    </table>
+                                </div>
 
-
-                        </t>
+                            </div>
+                        </div>
 
                     </t>
                 </t>

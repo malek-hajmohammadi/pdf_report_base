@@ -10,8 +10,6 @@ Long description of module's purpose
 
     'author': "Malek Hajmohammadi",
 
-
-
     'category': 'Education',
     'version': '0.1',
 
@@ -33,7 +31,15 @@ Long description of module's purpose
         'report/student_with_courses_template.xml',
         'report/report_actions.xml'
     ],
+    'assets': {
+        'web.report_assets_common': [
+            'school_b/static/src/css/pdf_report_style.css'
+        ],
+        'web.report_assets_pdf': [
+            'school_b/static/src/css/pdf_report_style.css'
+        ]
+    },
+
     "application": True,
 
 }
-
