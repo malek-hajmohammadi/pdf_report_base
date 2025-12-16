@@ -12,6 +12,8 @@
                         <field name="first_name"/>
                         <field name="last_name"/>
                         <field name="student_number"/>
+                        <field name="birth_date"/>
+
                     </group>
                     <notebook>
                         <page string="دروس انتخابی" name="taken_course">
@@ -42,6 +44,7 @@
                 <field name="first_name"/>
                 <field name="last_name"/>
                 <field name="student_number"/>
+                <field name="birth_date"/>
             </list>
         </field>
 

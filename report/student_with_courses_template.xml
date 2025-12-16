@@ -34,6 +34,15 @@
                                                    <t t-esc="o.student_number"/>
                                                 </td>
                                             </tr>
+                                            <tr>
+                                                <td>
+                                                    تاریخ تولد:
+                                                </td>
+                                                <td>
+                                                   <t t-esc="o.get_birth_date_jalali()"/>
+
+                                                </td>
+                                            </tr>
                                         </tbody>
                                     </table>
                                 </div>
